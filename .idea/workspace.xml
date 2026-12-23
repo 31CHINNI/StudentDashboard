@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="09b1ef07-8dfa-4fd1-a727-ecffdab6f365" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/StudentDashboard.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="09b1ef07-8dfa-4fd1-a727-ecffdab6f365" name="Changes" comment="initial commit">
+      <change afterPath="$PROJECT_DIR$/test.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -26,6 +24,77 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;31CHINNI&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/31CHINNI/StudentDashboard.git&quot;,
+    &quot;accountId&quot;: &quot;5f76189a-1eb9-41ee-9394-c28ad1c70417&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="4.002110482230991E-10" />
+      <entry key="MS500" value="0.025719401870256044" />
+      <entry key="S2" value="1.828461889563736" />
+      <entry key="S5" value="5.726980116567117" />
+      <entry key="S10" value="9.37705854313298" />
+      <entry key="S30" value="16.02203510480726" />
+      <entry key="S60" value="20.26470428333733" />
+      <entry key="M2" value="23.513360159815292" />
+      <entry key="M5" value="26.023780555231575" />
+      <entry key="M10" value="26.9783353776701" />
+      <entry key="M15" value="27.311166974173872" />
+      <entry key="M30" value="27.6516528393465" />
+      <entry key="H1" value="27.824830591225385" />
+      <entry key="H2" value="27.9121646724815" />
+      <entry key="H4" value="27.956019470929203" />
+      <entry key="D1" value="27.992661162684534" />
+      <entry key="W1" value="27.998951380171555" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000028351494" />
+      <entry key="S2" value="1.0129760941264203" />
+      <entry key="S5" value="1.1758966607704984" />
+      <entry key="S10" value="1.4194003585722101" />
+      <entry key="S30" value="1.7485306691227478" />
+      <entry key="S60" value="1.8651766693125442" />
+      <entry key="M2" value="1.9301487350486184" />
+      <entry key="M5" value="1.9714511347591956" />
+      <entry key="M10" value="1.9856222069125653" />
+      <entry key="M15" value="1.9903916875979168" />
+      <entry key="M30" value="1.995184248065612" />
+      <entry key="H1" value="1.997589218098117" />
+      <entry key="H2" value="1.9987938816883675" />
+      <entry key="H4" value="1.9993967588942678" />
+      <entry key="D1" value="1.9998994345355694" />
+      <entry key="W1" value="1.999985632885855" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="9.474502503736387E-7" />
+      <entry key="MS500" value="0.08758097221237937" />
+      <entry key="S2" value="2.318608009118162" />
+      <entry key="S5" value="6.510566918650002" />
+      <entry key="S10" value="10.41371033792781" />
+      <entry key="S30" value="17.47362850153421" />
+      <entry key="S60" value="21.92351527251056" />
+      <entry key="M2" value="25.318437790198296" />
+      <entry key="M5" value="27.938527606286254" />
+      <entry key="M10" value="28.934346573317878" />
+      <entry key="M15" value="29.281526193379666" />
+      <entry key="M30" value="29.636671826130346" />
+      <entry key="H1" value="29.817299322980098" />
+      <entry key="H2" value="29.90838877113198" />
+      <entry key="H4" value="29.954128943777448" />
+      <entry key="D1" value="29.99234571615791" />
+      <entry key="W1" value="29.99890630758757" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
   &quot;fromUser&quot;: false
@@ -35,22 +104,54 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.main.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "master",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyAllInterpretersConfigurable&quot;
   }
-}]]></component>
+}</component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="StudentDashboard" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="RUN_AS_SCRIPT" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -66,9 +167,30 @@
       <option name="presentableId" value="Default" />
       <updated>1795607528863</updated>
     </task>
+    <task id="LOCAL-00001" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1796875929939</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796875929939</updated>
+    </task>
+    <task id="LOCAL-00002" summary="initial commit">
+      <option name="closed" value="true" />
+      <created>1796876043873</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796876043873</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
 </project>
